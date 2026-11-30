@@ -554,6 +554,32 @@
 
 # Certificados
 
+## Não consegue emitir
+
+### Prazo mínimo para emissão
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais!</p>
+
+<p>O prazo mínimo para a emissão do certificado é o informado no início de cada curso no bloco lateral direito "Dados Gerais do Curso" no item "Prazo mínimo para obtenção do certificado".</p>
+
+<p>Atenciosamente,<br>(nome do atendente)</p>
+```
+
+### Em caso de insistência do cursista para antecipar a emissão do certificado
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>
+
+<p>Compreendemos sua solicitação, porém não podemos antecipar a emissão do certificado. O prazo mínimo para a emissão do certificado é o informado no início de cada curso no bloco lateral direito "Dados Gerais do Curso" no item "Prazo mínimo para obtenção do certificado".</p>
+
+<p>Atenciosamente,<br>(nome do atendente)</p>
+```
+
 ## Certificado já emitido
 
 ### Dados errados

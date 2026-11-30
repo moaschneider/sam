@@ -366,10 +366,28 @@
       "subtemas": [
         {
           "id": 1,
-          "titulo": "Certificado já emitido",
+          "titulo": "Não consegue emitir",
           "respostas": [
             {
               "id": 11,
+              "rotulo": "Prazo mínimo para emissão",
+              "texto": "Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais! O prazo mínimo para a emissão do certificado é o informado no início de cada curso no bloco lateral direito \"Dados Gerais do Curso\" no item \"Prazo mínimo para obtenção do certificado\". Atenciosamente, (nome do atendente)",
+              "texto_html": "<p>Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais!</p>\n<p>O prazo mínimo para a emissão do certificado é o informado no início de cada curso no bloco lateral direito \"Dados Gerais do Curso\" no item \"Prazo mínimo para obtenção do certificado\".</p>\n<p>Atenciosamente,<br>(nome do atendente)</p>"
+            },
+            {
+              "id": 12,
+              "rotulo": "Em caso de insistência do cursista para antecipar a emissão do certificado",
+              "texto": "Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais! Compreendemos sua solicitação, porém não podemos antecipar a emissão do certificado. O prazo mínimo para a emissão do certificado é o informado no início de cada curso no bloco lateral direito \"Dados Gerais do Curso\" no item \"Prazo mínimo para obtenção do certificado\". Atenciosamente, (nome do atendente)",
+              "texto_html": "<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>\n<p>Compreendemos sua solicitação, porém não podemos antecipar a emissão do certificado. O prazo mínimo para a emissão do certificado é o informado no início de cada curso no bloco lateral direito \"Dados Gerais do Curso\" no item \"Prazo mínimo para obtenção do certificado\".</p>\n<p>Atenciosamente,<br>(nome do atendente)</p>"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "titulo": "Certificado já emitido",
+          "respostas": [
+            {
+              "id": 21,
               "rotulo": "Dados errados",
               "texto": "Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais! Compreendemos sua solicitação, porém depois que o certificado é emitido, não pode ser mais alterado. A conferência dos dados no certificado é realizada antes da emissão pelo próprio cursista. Existe uma 1ª etapa somente para essa conferência. Após, existe uma 2ª etapa, onde você confirma que seus dados estão corretos, antes de gerar o certificado. É responsabilidade do cursista informar seus dados corretamente e fazer a conferência destes antes de emitir o certificado. Atenciosamente, (nome do atendente)",
               "texto_html": "<p>Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais!</p>\n<p>Compreendemos sua solicitação, porém depois que o certificado é emitido, não pode ser mais alterado. A conferência dos dados no certificado é realizada antes da emissão pelo próprio cursista. Existe uma 1ª etapa somente para essa conferência. Após, existe uma 2ª etapa, onde você confirma que seus dados estão corretos, antes de gerar o certificado.</p>\n<p>É responsabilidade do cursista informar seus dados corretamente e fazer a conferência destes antes de emitir o certificado.</p>\n<p>Atenciosamente,<br>(nome do atendente)</p>"

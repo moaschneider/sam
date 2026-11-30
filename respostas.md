@@ -572,6 +572,24 @@
 
 # Dúvidas não frequentes
 
+## Acesso a plataforma
+
+### Não consegue acessar a plataforma
+
+#### HTML
+
+```html
+<p>Caro(a) aluno(a), bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>
+
+<p>Não identificamos o problema que você informou. Você já tentou acessar a plataforma com outro navegador (Chrome, Firefox, Edge), a partir de outro equipamento ou verificou seu acesso à internet?</p>
+
+<p>Se mesmo assim, o problema persiste, poderia nos enviar um print da tela (incluindo o horário) mostrando o problema?</p>
+
+<p>Caso a dificuldade continue, entre novamente em contato.</p>
+
+<p>Atenciosamente,<br>(nome do atendente)</p>
+```
+
 ## MEC - SISTEC
 
 ### Cursos são reconhecidos / Concurso / Horas complementares / Atividades complementares
@@ -601,6 +619,24 @@
 <p>Sim. Não há impedimento para que você realize cursos na Plataforma Aprenda Mais enquanto realiza curso regular em instituição federal.</p>
 
 <p>Os cursos da plataforma são cursos livres e podem ser realizados de forma complementar, de acordo com seu interesse e disponibilidade.</p>
+
+<p>Atenciosamente,<br>(nome do atendente)</p>
+```
+
+## Parâmetro inválido - uso do plugin de tradução do Google
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>
+
+<p>Estamos aqui para lhe ajudar!</p>
+
+<p>Você pode acessar a plataforma de um navegador diferente (Chrome, Firefox, Edge)? Ou tentar sair da sua conta e fazer novamente o login na plataforma?</p>
+
+<p>Caso o erro persista, pedimos que entre em contato novamente.</p>
+
+<p>Qualquer dúvida, seguimos à disposição.</p>
 
 <p>Atenciosamente,<br>(nome do atendente)</p>
 ```

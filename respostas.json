@@ -108,13 +108,25 @@
       "subtemas": [
         {
           "id": 1,
-          "titulo": "Uso da plataforma",
+          "titulo": "Como se inscrever",
           "respostas": [
             {
               "id": 11,
-              "rotulo": "Como se inscrever",
+              "rotulo": null,
               "texto": "Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais! Para se inscrever em um curso, acesse a Plataforma Aprenda Mais com seu login e senha. Em seguida, navegue pelo catálogo de cursos disponíveis e selecione o curso de seu interesse. Ao acessar a página do curso, clique na opção “Inscrever-se”. Após a confirmação, o curso ficará disponível em seu ambiente para início dos estudos. Caso tenha alguma dificuldade durante a inscrição, entre novamente em contato com o suporte. Atenciosamente, (nome do atendente)",
               "texto_html": "<p>Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais!</p>\n<p>Para se inscrever em um curso, acesse a Plataforma Aprenda Mais com seu login e senha. Em seguida, navegue pelo catálogo de cursos disponíveis e selecione o curso de seu interesse.</p>\n<p>Ao acessar a página do curso, clique na opção “Inscrever-se”. Após a confirmação, o curso ficará disponível em seu ambiente para início dos estudos.</p>\n<p>Caso tenha alguma dificuldade durante a inscrição, entre novamente em contato com o suporte.</p>\n<p>Atenciosamente,<br>(nome do atendente)</p>"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "titulo": "Progresso do curso não atualiza",
+          "respostas": [
+            {
+              "id": 21,
+              "rotulo": null,
+              "texto": "Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais! Agradecemos por informar o erro: vamos verificar no sistema o que pode estar acontecendo. No entanto, esse item não irá interferir na emissão do seu certificado. No certificado constará a porcentagem do seu aproveitamento no curso, relacionado às notas obtidas nos testes. Atenciosamente, (nome do atendente)",
+              "texto_html": "<p>Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais!</p>\n<p>Agradecemos por informar o erro: vamos verificar no sistema o que pode estar acontecendo.</p>\n<p>No entanto, esse item não irá interferir na emissão do seu certificado. No certificado constará a porcentagem do seu aproveitamento no curso, relacionado às notas obtidas nos testes.</p>\n<p>Atenciosamente,<br>(nome do atendente)</p>"
             }
           ]
         }

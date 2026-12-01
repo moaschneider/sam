@@ -135,9 +135,7 @@
 
 # Cursos - informações gerais
 
-## Uso da plataforma
-
-### Como se inscrever
+## Como se inscrever
 
 #### HTML
 
@@ -153,6 +151,19 @@
 <p>Atenciosamente,<br>(nome do atendente)</p>
 ```
 
+## Progresso do curso não atualiza
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais!</p>
+
+<p>Agradecemos por informar o erro: vamos verificar no sistema o que pode estar acontecendo.</p>
+
+<p>No entanto, esse item não irá interferir na emissão do seu certificado. No certificado constará a porcentagem do seu aproveitamento no curso, relacionado às notas obtidas nos testes.</p>
+
+<p>Atenciosamente,<br>(nome do atendente)</p>
+```
 
 
 # Certificados - casos simples

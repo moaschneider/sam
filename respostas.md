@@ -346,6 +346,32 @@
 <p>Atenciosamente,<br> (nome do atendente)</p>
 ```
 
+### Se não conseguir acessar após a alteração
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>
+
+<p>Não identificamos o problema que você informou. Poderia nos enviar um print da tela completa (incluindo o horário), mostrando o problema?</p>
+
+<p>Atenciosamente,<br>(nome do atendente)</p>
+```
+
+### Se enviar print com usuário e e-mail preenchido
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>
+
+<p>Preencha somente seu usuário <strong>OU</strong> seu e-mail, <strong>nunca os dois</strong>.</p>
+
+<p>Recomendamos que você preencha apenas seu endereço de e-mail.</p>
+
+<p>Atenciosamente,<br>(nome do atendente)</p>
+```
+
 
 
 

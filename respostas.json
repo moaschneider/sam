@@ -247,6 +247,18 @@
               "rotulo": "Após proceder com a alteração",
               "texto": "Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais! Seu endereço de e-mail foi atualizado. Se você esqueceu sua senha, tudo o que precisa fazer é: Acesse a Plataforma Aprenda Mais ; No alto da página inicial clique no item \"Acessar\" no canto superior direito; Na página seguinte, clique em “Perdeu a Senha?” e preencha as informações solicitadas. Atenção: preencha somente seu usuário OU seu e-mail ; Você receberá um e-mail com as orientações para criar uma nova senha. Se a dificuldade continuar, entre novamente em contato. Atenciosamente, (nome do atendente)",
               "texto_html": "<p>Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais!</p>\n<p>Seu endereço de e-mail foi atualizado. Se você esqueceu sua senha, tudo o que precisa fazer é:</p>\n<ol>\n<li>Acesse a <a href=\"https://aprendamais.mec.gov.br\" target=\"_blank\">Plataforma Aprenda Mais</a>;</li>\n<li>No alto da página inicial clique no item \"Acessar\" no canto superior direito;</li>\n<li>Na página seguinte, clique em “Perdeu a Senha?” e preencha as informações solicitadas. <strong>Atenção: preencha somente seu usuário OU seu e-mail</strong>;</li>\n<li>Você receberá um e-mail com as orientações para criar uma nova senha.</li>\n</ol>\n<p>Se a dificuldade continuar, entre novamente em contato.</p>\n<p>Atenciosamente,<br> (nome do atendente)</p>"
+            },
+            {
+              "id": 52,
+              "rotulo": "Se não conseguir acessar após a alteração",
+              "texto": "Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais! Não identificamos o problema que você informou. Poderia nos enviar um print da tela completa (incluindo o horário), mostrando o problema? Atenciosamente, (nome do atendente)",
+              "texto_html": "<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>\n<p>Não identificamos o problema que você informou. Poderia nos enviar um print da tela completa (incluindo o horário), mostrando o problema?</p>\n<p>Atenciosamente,<br>(nome do atendente)</p>"
+            },
+            {
+              "id": 53,
+              "rotulo": "Se enviar print com usuário e e-mail preenchido",
+              "texto": "Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais! Preencha somente seu usuário OU seu e-mail, nunca os dois . Recomendamos que você preencha apenas seu endereço de e-mail. Atenciosamente, (nome do atendente)",
+              "texto_html": "<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>\n<p>Preencha somente seu usuário <strong>OU</strong> seu e-mail, <strong>nunca os dois</strong>.</p>\n<p>Recomendamos que você preencha apenas seu endereço de e-mail.</p>\n<p>Atenciosamente,<br>(nome do atendente)</p>"
             }
           ]
         },

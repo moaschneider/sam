@@ -422,6 +422,24 @@
     },
     {
       "id": "DVID",
+      "titulo": "Dúvidas dilema",
+      "subtemas": [
+        {
+          "id": 1,
+          "titulo": "Discordo do conteúdo",
+          "respostas": [
+            {
+              "id": 11,
+              "rotulo": "Caso o conteúdo esteja errado e ainda não tenha sido resolvido",
+              "texto": "Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais! Agradecemos sua atenção e disponibilidade em auxiliar no aprimoramento dos cursos da Aprenda Mais. Recebemos a solicitação e encaminhamos para os responsáveis. Atenciosamente, (escreva seu nome)",
+              "texto_html": "<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>\n<p>Agradecemos sua atenção e disponibilidade em auxiliar no aprimoramento dos cursos da Aprenda Mais.</p>\n<p>Recebemos a solicitação e encaminhamos para os responsáveis.</p>\n<p>Atenciosamente,<br>(escreva seu nome)</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DVID",
       "titulo": "Dúvidas não frequentes",
       "subtemas": [
         {

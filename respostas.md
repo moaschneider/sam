@@ -633,6 +633,25 @@
 <p>Atenciosamente,<br>(nome do atendente)</p>
 ```
 
+# Dúvidas dilema
+
+## Discordo do conteúdo
+
+### Caso o conteúdo esteja errado e ainda não tenha sido resolvido
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>
+
+<p>Agradecemos sua atenção e disponibilidade em auxiliar no aprimoramento dos cursos da Aprenda Mais.</p>
+
+<p>Recebemos a solicitação e encaminhamos para os responsáveis.</p>
+
+<p>Atenciosamente,<br>(escreva seu nome)</p>
+```
+
+
 # Dúvidas não frequentes
 
 ## Acesso a plataforma

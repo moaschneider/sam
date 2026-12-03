@@ -635,6 +635,22 @@
 
 # Dúvidas dilema
 
+## Discordo do gabarito
+
+### O gabarito está errado e a alteração de pontuação foi autorizada
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>
+
+<p>Agradecemos sua atenção e disponibilidade em auxiliar no aprimoramento dos cursos da Plataforma Aprenda Mais.</p>
+
+<p>Verificamos sua solicitação de revisão de gabarito e sua resposta foi considerada correta. Sua pontuação foi corrigida para a emissão do certificado.</p>
+
+<p>Atenciosamente,<br>(escreva seu nome)</p>
+```
+
 ## Discordo do conteúdo
 
 ### Caso o conteúdo esteja errado e ainda não tenha sido resolvido

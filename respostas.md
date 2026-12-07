@@ -212,6 +212,20 @@
 
 # Informações institucionais
 
+## Custo / Curso é pago? / Curso gratuito / Taxa emissão certificado / Certificado pago
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais!</p>
+
+<p>Todos os cursos ofertados na Plataforma Aprenda Mais são gratuitos.</p>
+
+<p>Não há cobrança de taxas para cadastro, inscrição, realização dos cursos ou emissão de certificados.</p>
+
+<p>Atenciosamente,<br>(nome do atendente)</p>
+```
+
 ## Plataforma diferente / Outra plataforma
 
 ### Cursista está querendo suporte para plataforma diferente

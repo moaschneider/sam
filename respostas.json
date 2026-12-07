@@ -430,6 +430,12 @@
           "respostas": [
             {
               "id": 11,
+              "rotulo": "Caso o gabarito esteja correto",
+              "texto": "Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais! Recebemos sua solicitação e verificamos que a correção do gabarito está correta e em conformidade com o conteúdo do curso. As respostas devem conter os mesmos termos utilizados no texto e estar em conformidade com as regras ortográficas e gramaticais. Agradecemos seu contato. Atenciosamente, (escreva seu nome)",
+              "texto_html": "<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>\n<p>Recebemos sua solicitação e verificamos que a correção do gabarito está correta e em conformidade com o conteúdo do curso. As respostas devem conter os mesmos termos utilizados no texto e estar em conformidade com as regras ortográficas e gramaticais.</p>\n<p>Agradecemos seu contato.</p>\n<p>Atenciosamente,<br>(escreva seu nome)</p>"
+            },
+            {
+              "id": 12,
               "rotulo": "O gabarito está errado e a alteração de pontuação foi autorizada",
               "texto": "Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais! Agradecemos sua atenção e disponibilidade em auxiliar no aprimoramento dos cursos da Plataforma Aprenda Mais. Verificamos sua solicitação de revisão de gabarito e sua resposta foi considerada correta. Sua pontuação foi corrigida para a emissão do certificado. Atenciosamente, (escreva seu nome)",
               "texto_html": "<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>\n<p>Agradecemos sua atenção e disponibilidade em auxiliar no aprimoramento dos cursos da Plataforma Aprenda Mais.</p>\n<p>Verificamos sua solicitação de revisão de gabarito e sua resposta foi considerada correta. Sua pontuação foi corrigida para a emissão do certificado.</p>\n<p>Atenciosamente,<br>(escreva seu nome)</p>"

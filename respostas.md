@@ -637,6 +637,20 @@
 
 ## Discordo do gabarito
 
+### Caso o gabarito esteja correto
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>
+
+<p>Recebemos sua solicitação e verificamos que a correção do gabarito está correta e em conformidade com o conteúdo do curso. As respostas devem conter os mesmos termos utilizados no texto e estar em conformidade com as regras ortográficas e gramaticais.</p>
+
+<p>Agradecemos seu contato.</p>
+
+<p>Atenciosamente,<br>(escreva seu nome)</p>
+```
+
 ### O gabarito está errado e a alteração de pontuação foi autorizada
 
 #### HTML

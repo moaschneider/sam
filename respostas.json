@@ -175,6 +175,24 @@
       ]
     },
     {
+      "id": "INFO",
+      "titulo": "Informações institucionais",
+      "subtemas": [
+        {
+          "id": 1,
+          "titulo": "Plataforma diferente / Outra plataforma",
+          "respostas": [
+            {
+              "id": 11,
+              "rotulo": "Cursista está querendo suporte para plataforma diferente",
+              "texto": "Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais! A Plataforma Aprenda Mais da Setec/MEC não está vinculada [[ NOME DA PLATAFORMA ]]. Os cursos oferecidos pela Aprenda Mais são de formação continuada e de curta duração (entre 20 e 60 horas). São gratuitos (inclusive os certificados) e on-line. Consulte as opções em Aprenda Mais: https://aprendamais.mec.gov.br/ . Atenciosamente, (escreva seu nome)",
+              "texto_html": "<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>\n<p>A Plataforma Aprenda Mais da Setec/MEC não está vinculada [[ NOME DA PLATAFORMA ]].</p>\n<p>Os cursos oferecidos pela Aprenda Mais são de formação continuada e de curta duração (entre 20 e 60 horas). São gratuitos (inclusive os certificados) e on-line. Consulte as opções em Aprenda Mais: https://aprendamais.mec.gov.br/ .</p>\n<p>Atenciosamente,<br>(escreva seu nome)</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "EMAI",
       "titulo": "E-MAIL",
       "subtemas": [

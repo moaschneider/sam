@@ -210,7 +210,23 @@
 <p>Atenciosamente,<br>(escreva seu nome)</p>
 ```
 
+# Informações institucionais
 
+## Plataforma diferente / Outra plataforma
+
+### Cursista está querendo suporte para plataforma diferente
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>
+
+<p>A Plataforma Aprenda Mais da Setec/MEC não está vinculada [[ NOME DA PLATAFORMA ]].</p>
+
+<p>Os cursos oferecidos pela Aprenda Mais são de formação continuada e de curta duração (entre 20 e 60 horas). São gratuitos (inclusive os certificados) e on-line. Consulte as opções em Aprenda Mais: https://aprendamais.mec.gov.br/ .</p>
+
+<p>Atenciosamente,<br>(escreva seu nome)</p>
+```
 
 # E-MAIL
 

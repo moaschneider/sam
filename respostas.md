@@ -337,6 +337,20 @@
 <p>Atenciosamente,<br>(escreva seu nome)</p>
 ```
 
+### Informar impossibilidade de ação (excluir conta e alterar e-mail)
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>
+
+<p>Verificamos que sua conta não está confirmada e, por esse motivo, não podemos realizar a exclusão/alteração do e-mail cadastrado.</p>
+
+<p>A plataforma aguarda 48 horas para que a confirmação da conta seja feita. Após esse período, sua conta é excluída, e você poderá se cadastrar novamente, caso deseje.</p>
+
+<p>Atenciosamente,<br>(escreva seu nome)</p>
+```
+
 
 
 ## Pedido de alteração fora do canal oficial
@@ -660,16 +674,6 @@
 <p>Compreendemos sua solicitação, porém não podemos antecipar a emissão do certificado. O prazo mínimo para a emissão do certificado é o informado no início de cada curso no bloco lateral direito "Dados Gerais do Curso" no item "Prazo mínimo para obtenção do certificado".</p>
 
 <p>Atenciosamente,<br>(nome do atendente)</p>
-```
-
-## Teste
-
-### Teste 2
-
-#### HTML
-
-```html
-<p>Texto de teste</p>
 ```
 
 ## Dados errados

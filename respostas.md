@@ -662,6 +662,32 @@
 <p>Atenciosamente,<br>(nome do atendente)</p>
 ```
 
+## Dados errados
+
+### Antes da emissão, fez apenas a conferência dos dados
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais!</p>
+
+<p>Para que você faça a emissão do certificado com os dados corretos, você deve atualizar seus dados cadastrais.</p>
+
+<p>Para isso, tudo que você precisa fazer é:</p>
+
+<ol>
+  <li>Acesse a Plataforma Aprenda Mais: https://aprendamais.mec.gov.br/ com seu login e senha;</li>
+  <li>Clique no seu nome no canto superior direito;</li>
+  <li>Clique em Perfil e localize: Modificar perfil;</li>
+  <li>Faça as correções necessárias; e</li>
+  <li>No final da página, clique em Atualizar perfil.</li>
+</ol>
+
+<p>Pronto! Seus dados foram atualizados.</p>
+
+<p>Atenciosamente,<br>(nome do atendente)</p>
+```
+
 ## Certificado já emitido
 
 ### Dados errados

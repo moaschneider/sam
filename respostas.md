@@ -597,6 +597,21 @@
 <p>Atenciosamente,<br>(escreva seu nome)</p>
 ```
 
+# SENHA
+
+## Endereço de e-mail é o mesmo do cadastro
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais!</p>
+
+<p>Pedimos que utilize a opção “Esqueci minha senha” (na tela de acesso da plataforma ou utilize o link direto: <a href="https://aprendamais.mec.gov.br/login/forgot_password.php">https://aprendamais.mec.gov.br/login/forgot_password.php</a>).</p>
+
+<p>Utilizando esta opção, uma mensagem com as orientações para criar uma nova senha será enviada para o seu e-mail. Pedimos que verifique sua caixa de entrada e também a caixa de spam.</p>
+
+<p>Atenciosamente,<br>(nome do atendente)</p>
+```
 
 
 # CURSOS

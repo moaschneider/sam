@@ -662,6 +662,16 @@
 <p>Atenciosamente,<br>(nome do atendente)</p>
 ```
 
+## Teste
+
+### Teste 2
+
+#### HTML
+
+```html
+<p>Texto de teste</p>
+```
+
 ## Dados errados
 
 ### Antes da emissão, fez apenas a conferência dos dados

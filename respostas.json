@@ -540,16 +540,28 @@
         },
         {
           "id": 2,
-          "titulo": "MEC - SISTEC",
+          "titulo": "Curso de capacitação de merendeiras",
           "respostas": [
             {
               "id": 21,
+              "rotulo": null,
+              "texto": "Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais! O curso de Capacitação de Merendeiras é destinado a um público específico, sendo o acesso restrito a profissionais da alimentação escolar das redes municipais, estaduais e federal. Merendeiras(os) devem preencher o formulário correspondente à região em que atuam. Após o cadastro, receberão por e-mail as orientações para acessar os cursos na plataforma Aprenda Mais. Atenciosamente, (nome do atendente)",
+              "texto_html": "<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>\n<p>O curso de Capacitação de Merendeiras é destinado a um público específico, sendo o acesso restrito a profissionais da alimentação escolar das redes municipais, estaduais e federal.</p>\n<p>Merendeiras(os) devem preencher o formulário correspondente à região em que atuam. Após o cadastro, receberão por e-mail as orientações para acessar os cursos na plataforma Aprenda Mais.</p>\n<p>Atenciosamente,<br>(nome do atendente)</p>"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "titulo": "MEC - SISTEC",
+          "respostas": [
+            {
+              "id": 31,
               "rotulo": "Cursos são reconhecidos / Concurso / Horas complementares / Atividades complementares",
               "texto": "Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais! Os cursos da Plataforma Aprenda Mais são ofertados por instituições da Rede Federal de Educação Profissional, Científica e Tecnológica, vinculadas ao Ministério da Educação (MEC). Os certificados emitidos são válidos como certificados de cursos livres, podendo ser utilizados para fins de comprovação conforme critérios da instituição ou organização que irá analisá-los. A aceitação do certificado depende da política da instituição ou órgão para o qual ele será apresentado. Atenciosamente, (nome do atendente)",
               "texto_html": "<p>Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais!</p>\n<p>Os cursos da Plataforma Aprenda Mais são ofertados por instituições da Rede Federal de Educação Profissional, Científica e Tecnológica, vinculadas ao Ministério da Educação (MEC).</p>\n<p>Os certificados emitidos são válidos como certificados de cursos livres, podendo ser utilizados para fins de comprovação conforme critérios da instituição ou organização que irá analisá-los.</p>\n<p>A aceitação do certificado depende da política da instituição ou órgão para o qual ele será apresentado.</p>\n<p>Atenciosamente,<br>(nome do atendente)</p>"
             },
             {
-              "id": 22,
+              "id": 32,
               "rotulo": "Posso fazer graduação / técnico federal e curso na plataforma?",
               "texto": "Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais! Sim. Não há impedimento para que você realize cursos na Plataforma Aprenda Mais enquanto realiza curso regular em instituição federal. Os cursos da plataforma são cursos livres e podem ser realizados de forma complementar, de acordo com seu interesse e disponibilidade. Atenciosamente, (nome do atendente)",
               "texto_html": "<p>Caro(a) cursista, bem-vindo(a) à Plataforma Aprenda Mais!</p>\n<p>Sim. Não há impedimento para que você realize cursos na Plataforma Aprenda Mais enquanto realiza curso regular em instituição federal.</p>\n<p>Os cursos da plataforma são cursos livres e podem ser realizados de forma complementar, de acordo com seu interesse e disponibilidade.</p>\n<p>Atenciosamente,<br>(nome do atendente)</p>"
@@ -557,11 +569,11 @@
           ]
         },
         {
-          "id": 3,
+          "id": 4,
           "titulo": "Parâmetro inválido - uso do plugin de tradução do Google",
           "respostas": [
             {
-              "id": 31,
+              "id": 41,
               "rotulo": null,
               "texto": "Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais! Estamos aqui para lhe ajudar! Você pode acessar a plataforma de um navegador diferente (Chrome, Firefox, Edge)? Ou tentar sair da sua conta e fazer novamente o login na plataforma? Caso o erro persista, pedimos que entre em contato novamente. Qualquer dúvida, seguimos à disposição. Atenciosamente, (nome do atendente)",
               "texto_html": "<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>\n<p>Estamos aqui para lhe ajudar!</p>\n<p>Você pode acessar a plataforma de um navegador diferente (Chrome, Firefox, Edge)? Ou tentar sair da sua conta e fazer novamente o login na plataforma?</p>\n<p>Caso o erro persista, pedimos que entre em contato novamente.</p>\n<p>Qualquer dúvida, seguimos à disposição.</p>\n<p>Atenciosamente,<br>(nome do atendente)</p>"

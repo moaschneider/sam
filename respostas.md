@@ -787,6 +787,20 @@
 <p>Atenciosamente,<br>(nome do atendente)</p>
 ```
 
+## Curso de capacitação de merendeiras
+
+#### HTML
+
+```html
+<p>Caro(a) cursista, bem-vindo(a) ao Suporte da Plataforma Aprenda Mais!</p>
+
+<p>O curso de Capacitação de Merendeiras é destinado a um público específico, sendo o acesso restrito a profissionais da alimentação escolar das redes municipais, estaduais e federal.</p>
+
+<p>Merendeiras(os) devem preencher o formulário correspondente à região em que atuam. Após o cadastro, receberão por e-mail as orientações para acessar os cursos na plataforma Aprenda Mais.</p>
+
+<p>Atenciosamente,<br>(nome do atendente)</p>
+```
+
 ## MEC - SISTEC
 
 ### Cursos são reconhecidos / Concurso / Horas complementares / Atividades complementares
